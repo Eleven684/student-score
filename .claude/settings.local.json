@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Bash(curl -s -c /tmp/cookies.txt -b /tmp/cookies.txt http://127.0.0.1:8002/scores)",
+      "Bash(curl -s -c /tmp/cookies.txt -b /tmp/cookies.txt \"http://127.0.0.1:8002/scores?search=张\")",
+      "Bash(curl -s -c /tmp/cookies.txt -b /tmp/cookies.txt \"http://127.0.0.1:8002/scores?search=%E5%BC%A0\")",
+      "Bash(curl -s -c /tmp/cookies.txt -b /tmp/cookies.txt \"http://127.0.0.1:8002/scores\")",
+      "Bash(curl -s -c /tmp/cookies.txt -b /tmp/cookies.txt \"http://127.0.0.1:8002/scores?search=%E6%B5%8B%E8%AF%95\")",
+      "Bash(curl -s -c /tmp/cookies.txt -b /tmp/cookies.txt \"http://127.0.0.1:8002/scores?page=3\")"
+    ]
+  }
+}
